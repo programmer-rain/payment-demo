@@ -1,0 +1,43 @@
+# Copyright (c) 2026 Rain的Java大神之路
+spring:
+  application:
+    name: payment-demo-backend
+  datasource:
+    url: jdbc:h2:mem:paymentdemo;MODE=PostgreSQL;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: create-drop
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+payment:
+  # 仅供本地教学演示；生产环境必须替换为密钥管理系统中的随机强密钥。
+  hmac-secret: local-demo-only-change-me-in-production
+  callback-max-skew-seconds: 300
+  auto-query-after-seconds: 10
+  scheduling:
+    enabled: true
+    outbox-fixed-delay-ms: 1000
+    auto-query-fixed-delay-ms: 5000
+
+logging:
+  level:
+    com.rain.paymentdemo: INFO

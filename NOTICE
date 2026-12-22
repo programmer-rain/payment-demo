@@ -1,0 +1,24 @@
+Payment Reliability Lab
+Copyright (c) 2026 Rain的Java大神之路
+
+This project is licensed under the Apache License, Version 2.0.
+See the LICENSE file for the full license text.
+
+The application source code, styles, text and UI assets in this project are
+original teaching material. No proprietary payment SDK, external image, icon
+font or closed-source service is included.
+
+Main open-source dependencies:
+- Spring Boot, Spring Framework, Jackson: Apache License 2.0
+- Hibernate ORM: GNU Lesser General Public License 2.1
+- H2 Database: Eclipse Public License 2.0 / Mozilla Public License 2.0
+- JUnit 5: Eclipse Public License 2.0
+- Vue, Vite, Pinia, Axios, Zod, Vitest: MIT License
+- TypeScript: Apache License 2.0
+
+Dependencies retain their own licenses and notices. Refer to the package
+metadata and each upstream project for the complete license texts.
+
+This project uses simulated channels only. It never connects to real payment
+services and must not be used as a production payment system without a full
+security, compliance, reliability and financial-controls review.
